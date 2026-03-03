@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  background-color: #3a3737;
+}
+
+.full {
+  width: 100vw;
+  height: 100vh;
+  /* Opcional: para centrar contenido */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
