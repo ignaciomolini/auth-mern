@@ -118,7 +118,7 @@ const Register = () => {
             </button>
             {isLoading && <Loader />}
           </form>
-          <div className="mt-4">
+          <div className="mt-5">
             <p className="text-white">
               Already have an account?{" "}
               <Link
